@@ -1,0 +1,13 @@
+pip install django
+
+Admin Panel:
+URL: http://127.0.0.1:8000/admin/
+
+Username: admin
+Password: admin
+
+Airport Route Search Page:
+http://127.0.0.1:8000/
+
+Add Airport (Create):
+http://127.0.0.1:8000/add-airport/
